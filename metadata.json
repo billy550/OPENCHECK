@@ -1,0 +1,7 @@
+{
+  "name": "(Public) 開票啦 OPEN CHECK",
+  "description": "A pragmatic, privacy-first cheque writer for HK parents and SMEs. Converts numbers to words (Chinese/English), previews, and prints cheques instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

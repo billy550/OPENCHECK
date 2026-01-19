@@ -1,0 +1,10 @@
+{
+  "name": "開票啦 OPEN CHECK",
+  "short_name": "OpenCheck",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7ED",
+  "theme_color": "#FFF7ED",
+  "orientation": "portrait",
+  "icons": []
+}
